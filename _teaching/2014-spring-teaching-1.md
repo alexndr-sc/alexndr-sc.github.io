@@ -30,7 +30,11 @@ Anastasios **BRENNER**, _Epistemology Historicized: The French Tradition_.  _(op
 
 # Bloco 1: A Cosmologia dos Antigos
 
-**Aulas 3-5 (30/11, 02/12 e 07/12)**: A Cosmologia dos Antigos, aspectos filosóficos e científicos. 
+**Aulas 3-5 (02/12, 04/12 e 09/12)**: A Cosmologia dos Antigos, aspectos filosóficos e científicos. 
+
+Aula 3: I. THE EARTH, THE SKY, THE HORIZON
+Aula 4: II. THE STARS
+Aula 5: III. THE SPHERICAL WORLD AND THE REASONS FOR ITS SUCCESS
 
 **Bibliografia**  
   
@@ -39,18 +43,18 @@ E. R. **HARRISON**. Cosmology: the science of the universe, Three cosmic systems
 
 # Bloco 2: Revolução Científica, A Ciência Clássica e o Declínio da Cosmologia
 
-Aula 6 e 7 (12/12 e 14/12): Revolução Copernicana
+Aulas 6-8 (11/12, 16/12 e 18/12): Revolução Copernicana
 
-
-Alexandre **KOYRÉ**. Do mundo fechado ao universo infinito, Cap. 2 A Nova Astronomia e a Nova Metafísica.  
-Norriss S **HETHERINGTON**. _Cosmology: Historical, Literary, Philosophical, Religious, and Scientific Perspectives_. _(opcional)_
-Cap. 8 Copernicus _(opcicional)_ e Cap. 11 A New Physics and a New Cosmology _(opcional)_.  
+Aula 6: Do mundo fechado ao universo infinito - Introdução.  
+Aula 7: Do mundo fechado ao universo infinito - II. A Nova Astronomia e a Nova Metafísica. (Koyré)  
+Aula 8: Do mundo fechado ao universo infinito - II. A Nova Astronomia e a Nova Metafísica. (Koyré)   
   
-  
-Recesso
+**RECESSO**
 
-
-Aula 8 (25/01)  
+Aula 9 (20/01): Retomada.  
+Aula 10 (22/01): III. A Nova Astronomia e a Contra Nova Metafísica. (Koyré)  
+Aula 11 (27/01): IV. Coisas que ninguém nunca viu antes e pensamentos que ninguém teve: a descoberta de novos astros no espaço físico e a materialização do espaço (Koyré)  
+Aula 12 (29/01): 
 
 
 
