@@ -46,20 +46,20 @@ Aula 5: III. THE SPHERICAL WORLD AND THE REASONS FOR ITS SUCCESS [1]
 Aulas 6-8 (11/12, 16/12 e 18/12): Revolução Copernicana
 
 Aula 6: Do mundo fechado ao universo infinito - Introdução. [1]    
-Aula 7: Do mundo fechado ao universo infinito - II. A Nova Astronomia e a Nova Metafísica. [1]  
+Aula 7: Do mundo fechado ao universo infinito - II. A Nova Astronomia e a Nova Metafísica. [1]   
 Aula 8: Do mundo fechado ao universo infinito - II. A Nova Astronomia e a Nova Metafísica. [1]   
   
 **RECESSO**
 
 Aula 9 (20/01): Retomada.  
-Aula 10 (22/01): III. A Nova Astronomia e a Contra Nova Metafísica. (Koyré)  
-Aula 11 (27/01): IV. Coisas que ninguém nunca viu antes e pensamentos que ninguém teve: a descoberta de novos astros no espaço físico e a materialização do espaço (Koyré)  
+Aula 10 (22/01): III. A Nova Astronomia e a Contra Nova Metafísica. [1]    
+Aula 11 (27/01): IV. Coisas que ninguém nunca viu antes e pensamentos que ninguém teve: a descoberta de novos astros no espaço físico e a materialização do espaço. [1]   
 Aula 12 (29/01): 
 
 **Bibliografia**  
-[1] Alexandre **KOYRÉ**. Do Mundo Fechado ao Universo Infinito.
-[2]
-[3]
+
+[1] Alexandre **KOYRÉ**. Do Mundo Fechado ao Universo Infinito.  
+[2] Noriss S. **HETHERINGTON**. Cosmology: Historical, Literary, Philosophical, Religious, and Scientific Perspectives
 
 # Bloco 3:
 
