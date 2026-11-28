@@ -38,8 +38,8 @@ Aula 5: III. THE SPHERICAL WORLD AND THE REASONS FOR ITS SUCCESS [1]
 
 **Bibliografia**  
   
-[1] Jacques **MERLEAU-PONTY** e Bruno **MORANDO**, _Rebirth of Cosmology_, Part one. 
-[2] E. R. **HARRISON**. Cosmology: the science of the universe, Three cosmic systems of the Ancient World.  _(opcional)_  
+[1] Jacques **MERLEAU-PONTY** e Bruno **MORANDO**, _Rebirth of Cosmology_, Part one.   
+[2] E. R. **HARRISON**. Cosmology: the science of the universe, Three cosmic systems of the Ancient World.  _(opcional)_   
 
 # Bloco 2: Revolução Científica, A Ciência Clássica e o Declínio da Cosmologia
 
